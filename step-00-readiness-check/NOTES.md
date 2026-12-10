@@ -13,9 +13,9 @@ Node fix: The Node version is not up to date, so I updated it using fnm but powe
 
 ### 1. Git and GitHub
 
-**Result:** TODO (mark Passed after the commit and the `step-00-done` tag show on my fork)
+**Result:** Passed
 
-I use VS Code for Git instead of GitHub Desktop because I'm low on disk space.
+I use VS Code for Git instead of GitHub Desktop because I'm low on disk space. I committed, tagged and pushed from VS Code.
 
 ### 2. The terminal
 
